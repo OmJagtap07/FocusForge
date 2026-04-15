@@ -14,4 +14,4 @@ exports.getMotivation = (req, res) => {
   res.json({
     quote: randomQuote
   });
-};
+}; 
