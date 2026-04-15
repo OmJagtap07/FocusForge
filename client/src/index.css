@@ -81,11 +81,11 @@ header {
   color: #94a3b8;
 }
 
-/* Redesign candidate styles */
-.motivation-widget {
-  background-color: #fffbeb;
+/* Progress Tracker updates */
+.progress-tracker {
+  background-color: #f0fdf4;
   padding: 15px;
-  border: 1px solid #fde68a;
+  border: 1px solid #bbf7d0;
   border-radius: 8px;
   text-align: center;
   min-height: 150px;
@@ -94,14 +94,41 @@ header {
   justify-content: center;
 }
 
-.motivation-widget h3 {
+.progress-tracker h3 {
   margin-top: 0;
   font-size: 1rem;
-  color: #d97706;
+  color: #166534;
 }
 
-.motivation-widget p {
-  font-style: italic;
+.progress-tracker p {
   font-size: 0.9rem;
-  color: #92400e;
+  color: #15803d;
+  margin-bottom: 5px;
+}
+
+.progress-stats {
+  font-size: 1.5rem;
+  color: #16a34a;
+  margin-bottom: 10px;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 10px;
+  background-color: #dcfce7;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #22c55e;
+  transition: width 0.3s ease;
+}
+
+.progress-percentage {
+  font-size: 0.8rem;
+  color: #166534;
+  font-weight: bold;
 }
